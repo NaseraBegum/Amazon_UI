@@ -1,0 +1,33 @@
+
+.category-nav {
+    height: 40px;
+    background-color: #232f3e;
+    color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+
+    padding: 0 10px;
+    gap: 15px;
+}
+
+.category-all {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-weight: bold;
+}
+
+.category-nav p {
+    font-size: 14px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.category-nav p:hover,
+.category-all:hover {
+    outline: 1px solid white;
+    padding: 5px;
+    cursor: pointer;
+}

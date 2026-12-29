@@ -1,0 +1,58 @@
+
+.shopping-section {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 20px;
+    background: #eaeded;
+}
+
+.shopping-card {
+    background: white;
+    padding: 20px;
+    min-height: 400px;
+    
+}
+
+.shopping-card h2 {
+    font-size: 21px;
+    margin-bottom: 20px;
+    color: black;
+}
+
+.shopping-images {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.shopping-images img {
+    width: 100%;
+    height: 130px;
+    object-fit: cover;
+}
+
+.shopping-card a {
+    display: inline-block;
+    margin-top: 20px;
+    color: #007185;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.shopping-card a:hover {
+    color: #c7511f;
+    text-decoration: underline;
+}
+
+@media (max-width: 900px) {
+    .shopping-section {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .shopping-section {
+        grid-template-columns: 1fr;
+    }
+}

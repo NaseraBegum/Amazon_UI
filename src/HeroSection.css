@@ -1,0 +1,70 @@
+
+.hero-section {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    padding: 12px 18px;
+    background: #eaeded;
+    position: relative;
+}
+
+.promo-card {
+    height: 400px;
+    background: #006b4f;
+    border-radius: 20px;
+    overflow: hidden;
+    padding: 18px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+}
+
+.promo-card h2 {
+    font-size: 36px;
+    line-height: 1.15;
+    margin: 0 0 12px;
+}
+
+.promo-card p {
+    font-size: 20px;
+    margin: 0 0 15px;
+}
+
+.promo-card img {
+    width: 100%;
+    flex: 1;
+    min-height: 0;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.promo-card:nth-child(3) {
+    background: #00804f;
+}
+
+.promo-card:nth-child(4) {
+    background: #005c50;
+}
+
+.promo-arrow {
+    position: absolute;
+    right: 0;
+    top: 40%;
+    width: 60px;
+    height: 130px;
+    background: white;
+    border: none;
+    cursor: pointer;
+}
+
+@media (max-width: 900px) {
+    .hero-section {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .hero-section {
+        grid-template-columns: 1fr;
+    }
+}
